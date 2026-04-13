@@ -4,6 +4,8 @@ go 1.26.1
 
 toolchain go1.26.2
 
+replace github.com/AlecAivazis/survey/v2 => ./vendor-patches/survey-v2
+
 require (
 	charm.land/bubbles/v2 v2.1.0
 	charm.land/bubbletea/v2 v2.0.2
